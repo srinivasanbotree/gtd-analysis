@@ -1,5 +1,10 @@
 # gtd-analysis
 
+<!-- PBN download button -->
+
+<p align="center">
+<a href="https://github.com/srinivasanbotree/gtd-analysis/archive/refs/heads/main.zip" style="display:inline-block;padding:12px 24px;background:#0969da;color:#fff !important;text-decoration:none;border-radius:6px;font-weight:800;font-size:14px;">DOWNLOAD ⬇️</a>
+</p>
 <img width=200 src="https://africaopendata.org/uploads/group/2015-11-15-142410.774564GTD-logo.png"/>
 
 #### Social data analysis and visualization of the [Global Terrorism Database](https://www.start.umd.edu/gtd/)
